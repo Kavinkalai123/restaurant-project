@@ -27,21 +27,22 @@
     height:150px;
     padding:0px 5%;
     display:flex;
-    justify-content:space-between;
+    justify-content:center;
+    gap:60px;
     align-items:center;
 }
 .nav-left{
     display:flex;
     /* justify-content:space-around; */
     align-items:center;
-    gap:50px;
+    gap:30px;
     
 }
 
 .nav-left a,.nav-right a{
     color:sandybrown;
     text-decoration:none;
-    font-size:25px;
+    font-size:20px;
     font-weight:600;
 }
 
@@ -49,7 +50,7 @@
     display:flex;
     /* justify-content:space-around; */
     align-items:center;
-    gap:50px;
+    gap:30px;
 }
 /* .line{
     width:30px;
@@ -59,7 +60,7 @@
 
 .logo{
     color:white;
-    font-size:30px;
+    font-size:25px;
     display:flex;
     flex-direction:column;
     /* justify-content:space-around; */
@@ -71,6 +72,7 @@
     justify-content:center;
     align-items:center;
     gap:5px;
+    white-space:nowrap;
 }
 .logo p span {
     width: 50px;
@@ -78,14 +80,14 @@
     background-color: sandybrown;
 }
 .hero-content{
-    width:1800px;
-    height:800px;
+    width:100%;
+    height:400px;
     /* background-color: aqua;  */
-    padding:100px 180px;
+    padding:30px 180px;
 }
 .hero-content h1{
-    font-size: 100px;
-    margin-bottom:30px;
+    font-size: 80px;
+    margin-bottom:20px;
 }
 .hero-content h1 span{
     color:antiquewhite;
@@ -98,11 +100,11 @@
     font-weight: 550;
     color: rgb(154, 45, 45);
     line-height: 1.5;
-    margin-bottom: 40px;
+    margin-bottom: 30px;
 }
 .button{
     display:inline-block;
-    padding:25px 30px;
+    padding:20px 25px;
     background-color:black;
     color:aliceblue;
     font-size:25px;
@@ -131,7 +133,7 @@
     display:inline-block;
     /* padding:10px 30px; */
     width: 300px;
-    height:100px;
+    height:60px;
     /* background-color: aqua; */
     display:flex;
     justify-content: center;
@@ -140,5 +142,6 @@
 }
   .last{
     background-color: sandybrown;
+    border-color:sandybrown ;
 }
 
