@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.hero{
+    width:100%;
+    height:100vh;
+    background-image: url("pexels-nadin-sh-78971847-13485216.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    overflow-y: hidden; 
+
+
+    
+}
+/* .bottom{
+    width:100%;
+    height:250px;
+    background-color:rgb(41, 30, 30)
+} */
+
+.navbar{
+    width:100%;
+    height:150px;
+    padding:0px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.nav-left{
+    display:flex;
+    /* justify-content:space-around; */
+    align-items:center;
+    gap:50px;
+    
+}
+
+.nav-left a,.nav-right a{
+    color:sandybrown;
+    text-decoration:none;
+    font-size:25px;
+    font-weight:600;
+}
+
+.nav-right{
+    display:flex;
+    /* justify-content:space-around; */
+    align-items:center;
+    gap:50px;
+}
+/* .line{
+    width:30px;
+    height:3px;
+    color:white;
+    */
+
+.logo{
+    color:white;
+    font-size:30px;
+    display:flex;
+    flex-direction:column;
+    /* justify-content:space-around; */
+    gap:15px; 
+    align-items:center;
+}
+.logo p{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:5px;
+}
+.logo p span {
+    width: 50px;
+    height: 3px;
+    background-color: sandybrown;
+}
+.hero-content{
+    width:1800px;
+    height:800px;
+    /* background-color: aqua;  */
+    padding:100px 180px;
+}
+.hero-content h1{
+    font-size: 100px;
+    margin-bottom:30px;
+}
+.hero-content h1 span{
+    color:antiquewhite;
+}
+.hero-content p{
+    font-size: 25px;
+    word-spacing: 5px;
+    max-width: 730px;
+    /* text-align: justify;  */
+    font-weight: 550;
+    color: rgb(154, 45, 45);
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+.button{
+    display:inline-block;
+    padding:25px 30px;
+    background-color:black;
+    color:aliceblue;
+    font-size:25px;
+    text-decoration: none;
+    word-spacing: 10px;
+    letter-spacing:2px;
+}
+.button a{
+    color:aliceblue;
+    text-decoration: none;
+}
+
+.hero-bottom{
+    width:100%;
+    height: 180px;
+    /* background-color: brown; */
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    font-size:30px;
+    font-weight: 700;
+
+    
+}
+.box{
+    display:inline-block;
+    /* padding:10px 30px; */
+    width: 300px;
+    height:100px;
+    /* background-color: aqua; */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border:4px solid black;
+}
+  .last{
+    background-color: sandybrown;
+}
+
